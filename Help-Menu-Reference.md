@@ -1,6 +1,3 @@
-# Help
-This is the output of the help menu within the program.
-
 **0_ _ INP INPut** - Copy the input card into cell number _ _ , and advance the input device to the next card. If the input card is blank, then advance the input device, set the contents of the program counter to 00, and halt the SC processor.
 
 **1_ _ OUT OUTput** - Copy the contents of cell number _ _ onto the output card and advance the output device one card.
