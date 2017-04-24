@@ -129,3 +129,6 @@ It will then run through the emulation, output the result and return you back to
 
 # Step Option
 This option is to help show you what happens in every step of your emulation program. It executes, then outputs after you hit enter.
+
+# Help
+[This is the output of the help menu within the program.](https://github.com/pbarnum/simplecomputeremulator/wiki/Help-Menu-Reference)
